@@ -11,7 +11,7 @@ __pycache__/
 data/
 
 # Heavy Saved Models & Binaries (GitHub file size limit is 100MB)
-*.h5
+#*.h5
 *.keras
 categories.npy
 
