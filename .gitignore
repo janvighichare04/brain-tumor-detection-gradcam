@@ -1,0 +1,24 @@
+# Virtual Environment
+.venv/
+env/
+venv/
+
+# Python Caches
+__pycache__/
+*.pyc
+
+# Local Data (Upload dataset separately via Kaggle/Drive link in README)
+data/
+
+# Heavy Saved Models & Binaries (GitHub file size limit is 100MB)
+*.h5
+*.keras
+categories.npy
+
+# Generated Test PDFs & Sample Exports
+*.pdf
+Clinical_Report_*.pdf
+
+# VS Code / IDE settings
+.vscode/
+.idea/
